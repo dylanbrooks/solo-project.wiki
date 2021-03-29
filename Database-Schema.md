@@ -1,3 +1,5 @@
+![Schema Photo](https://imgur.com/FhPss1A)
+
 # Users
 
 | __Column Name__ | __Data type__ | __Details__ |
