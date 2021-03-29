@@ -1,4 +1,3 @@
-![](https://imgur.com/FhPss1A)
 
 # Users
 
