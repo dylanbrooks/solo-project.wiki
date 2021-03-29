@@ -1,4 +1,4 @@
-![Schema Photo](https://imgur.com/FhPss1A)
+![](https://imgur.com/FhPss1A)
 
 # Users
 
