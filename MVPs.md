@@ -1,9 +1,9 @@
 # MVPs
 
-## Songs and their lyrics
+## Song CRUD
 
-## Annotations of the lyrics
+## Songs playing with progress bar and continuous play
 
-## Comments on songs
+## Comments
 
-## Upvotes on songs
+## User pages
