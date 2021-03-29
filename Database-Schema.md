@@ -4,6 +4,7 @@
 |-------------|------------|------------|
 |     id      | integer    | not null, primary key     |
 |    username | string     | not null, unique  |
+|    bio | string     |   |
 | hashedPassword | string.binary | not null, unique
 | email |  string | not null, indexed, unique|
 
